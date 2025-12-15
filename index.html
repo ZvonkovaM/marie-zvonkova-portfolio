@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Advent+Pro:ital,wght@0,100..900;1,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <ul>
+          <li><a href="#omne" class="nav-link">O mně</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img
+          src="váza1.webp"
+          alt="zátiší s usušenou květinou ve váze"
+          class="hero-bg"
+        />
+        <div class="hero-headlinecontent">
+          <p class="hero-tagline">Design, který dává smysl</p>
+          <h1 class="hero-title">Marie Zvonková</h1>
+          <p class="hero-subtitle">UX/UI designer</p>
+         
+        </div>
+
+        <a href="#kontakt" class="btn btn-primary hero-cta">
+          Napište mi
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path
+              d="M7.5 15L12.5 10L7.5 5"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+      </section>
+
+      <section id="omne" class="content-block align-left">
+        <div class="content-inner">
+          <h2>O mně</h2>
+          <p class="about-text">
+            Jsem UX/UI designérka, která věří v jednoduchost, jasná sdělení a smysluplná řešení.
+          </p>
+          <p class="about-text">
+            V designu mě přitahuje proces navrhování a hledání variant, které
+            vedou k výsledku, jenž je funkční, srozumitelný a vizuálně
+            přirozený.
+          </p>
+          <p class="about-text"> 
+            Zkušenosti z práce v CAD mi daly cit pro strukturu a omezení, práce s dětmi a mládeží zase empatii a trpělivost.
+          </p>
+          <p class="about-text">
+            Tyto přístupy propojuji v přehledném a lidském designu. Ráda pracuji na projektech se společenským nebo environmentálním přesahem.
+          
+        
+          </p>
+          <a href="#portfolio" class="btn btn-primary btn-about">
+            Moje práce
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path
+                d="M7.5 15L12.5 10L7.5 5"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </section>
+      <section id="portfolio" class="content-block align-right">
+        <div class="content-inner portfolio-intro">
+          <h2>Portfolio</h2>
+          <p class="about-text">
+            Všechny projekty jsou fiktivní a ukazují určitou část pracovního
+            postupu. V ideálním procesu projekt začíná setkáním a rozhovorem s
+            klientem, následuje vyplnění briefu, tvorba moodboardu, wireframe a
+            nakonec detailní návrh a prototyp
+          </p>
+          <a href="#kontakt" class="btn btn-primary btn-about">
+            Kontaktujte mě
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path
+                d="M7.5 15L12.5 10L7.5 5"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- Moodboard -->
+      <section class="project project-center">
+        <div class="project-inner image-right">
+          <div class="project-image">
+            <img src="moodboard-náhled1.webp" alt="ukázky moodboardů" />
+          </div>
+          <div class="project-content">
+            <h3>Moodboard</h3>
+            <p>
+              Vizuální směr projektu a hledání atmosféry, barev a typografie.
+            </p>
+            <button class="btn btn-primary btn-more">Více</button>
+          </div>
+        </div>
+        <div class="project-detail-wrapper">
+          <div class="project-details align-right">
+            <p class="project-detail-text">
+              Vytvořila jsem tři odlišné moodboardy na stejný brief.
+              Každý přináší jiný vizuální směr a ukazuje, jak se může lišit atmosféra, barevnost a styl projektu při stejném zadání.
+              Moodboardy slouží jako podklad pro volbu finálního vizuálního tónu ještě před návrhem rozhraní.
+</p>
+<p class="project-detail-text">* Jedná se o fiktivní projekt vytvořený pro cvičné účely, není to oficiální práce pro uvedenou firmu.
+
+            </p>
+            <div class="project-detail-photos">
+              <img
+                src="moodboard 1.webp"
+                alt="Moodboard foto 1"
+                class="photo-right"
+              />
+              <img
+                src="moodboard 2.webp"
+                alt="Moodboard foto 2"
+                class="photo-left"
+              />
+              <img
+                src="moodboard 3.webp"
+                alt="Moodboard foto 3"
+                class="photo-right"
+              />
+            </div>
+            <button class="btn btn-primary btn-back">Zpět na přehled</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Wireframe -->
+      <section class="project project-center">
+        <div class="project-inner image-left">
+          <div class="project-image">
+            <img src="wireframe-náhled.webp" alt="Wireframe projektu" />
+          </div>
+          <div class="project-content">
+            <h3>Wireframe</h3>
+            <p>
+              Testování struktury a uspořádání obsahu bez vizuálních detailů.
+            </p>
+            <button class="btn btn-primary btn-more">Více</button>
+          </div>
+        </div>
+        <div class="project-detail-wrapper">
+    <div class="project-details align-right  text-right"> 
+             <p class="project-detail-text">
+        
+            Tyto low-fidelity wireframy vznikly v rámci fiktivních projektů (e-shop, zpravodajský server, vzdělávací web). Slouží k rychlé vizualizaci struktury obsahu, základního rozvržení stránek a uživatelských toků jako příprava pro další fáze návrhu.
+          </p>
+          <div class="project-detail-photos">
+            <img src="wireframe 1.webp" alt="Wireframe foto 1" />
+            <img src="wirefrime 2.webp" alt="Wireframe foto 2" />
+            <img src="wireframe 3.webp" alt="Wireframe foto 3" class="is-mobile" />
+          </div>
+          <button class="btn btn-primary btn-back">Zpět na přehled</button>
+        </div>
+      </section>
+
+      <!-- Banner -->
+      <section class="project project-center">
+        <div class="project-inner image-right">
+          <div class="project-image">
+            <img src="banner-náhled.webp" alt="Banner projektu" />
+          </div>
+          <div class="project-content">
+            <h3>Banner</h3>
+            <p>Grafický prvek podporující vizuální identitu projektu.</p>
+            <button class="btn btn-primary btn-more">Více</button>
+          </div>
+        </div>
+         <div class="project-detail-wrapper">
+          <div class="project-details align-right">
+            <p class="project-detail-text">
+          Fiktivní projekt zaměřený na návrh banneru pro sociální sítě u příležitosti Dne seniorů. Cílem bylo vytvořit vizuálně příjemný a atraktivní design, který funguje na desktopu, tabletu i mobilu. Při tvorbě jsem se soustředila na estetiku, harmonii barev a proporce prvků tak, aby banner působil vyváženě a příjemně, a zároveň odpovídal tématu akce.</p>
+          <div class="project-detail-photos">
+            <img src="banner 1.webp" alt="Banner foto 1" />
+            <img src="banner 2.webp" alt="Banner foto 2" />
+            <img src="banner 3.webp" alt="Banner foto 3" class="is-mobile" />
+          </div>
+          <button class="btn btn-primary btn-back">Zpět na přehled</button>
+        </div>
+      </section>
+
+      <!-- Aplikace -->
+      <section class="project project-center">
+        <div class="project-inner image-left">
+          <div class="project-image">
+            <img src="aplikace-náhled.webp" alt="Aplikace projektu" />
+          </div>
+          <div class="project-content">
+            <h3>Aplikace</h3>
+            <p>Obrazovky fiktivní rezervační aplikace</p>
+            <button class="btn btn-primary btn-more">Více</button>
+          </div>
+        </div>
+         <div class="project-detail-wrapper">
+    <div class="project-details align-left ">
+      <p class="project-detail-text">
+          
+           Na základě existujícího zadání jsem navrhla čtyři hlavní obrazovky fiktivní mobilní rezervační aplikace. Cílem bylo vyzkoušet práci s rozvržením obsahu, základními uživatelskými kroky a orientací v aplikaci.
+
+Návrh zahrnuje splash screen, úvodní obrazovku, detail rezervace a kalendář. Zaměřila jsem se na přehlednost, srozumitelnou hierarchii prvků a jednoduché ovládání.
+          </p>
+          <div class="project-detail-photos mobile-grid">
+            <img src="aplikace 1.webp" alt="Aplikace foto 1" class="is-mobile"/>
+            <img src="aplikace 2.webp" alt="Aplikace foto 2" class="is-mobile" />
+            <img src="aplikace 3.webp" alt="Aplikace foto 3" class="is-mobile"/>
+            <img src="aplikace 4.webp" alt="Aplikace foto 4" class="is-mobile" />
+          </div>
+          <button class="btn btn-primary btn-back">Zpět na přehled</button>
+        </div>
+      </section>
+
+      <section id="kontakt" class="contact">
+        <div class="contact-inner">
+          <h2>Napište mi</h2>
+          <div class="contact-item">
+            <img src="linkedin-icon 1.png" alt="LinkedIn" class="contact-icon" />
+            <a href="https://www.linkedin.com/in/tvojeprofil" target="_blank"
+              >www.linkedin.com/in/marie-zvonková-work</a
+            >
+          </div>
+          <div class="contact-item">
+            <img src="e-mail.png" alt="Email" class="contact-icon" />
+            <a href="mailto:tvoje@email.cz">marie.zvonkova.work@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
